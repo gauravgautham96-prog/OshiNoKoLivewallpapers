@@ -1,4 +1,4 @@
---README.md
+#OshiNoKoLivewallpapers
 OSHI NO KO CLOCK ULTRA  |  Version 7.5 / 3.0
 Windows 10 / 11, 64-bit (x64)
 Made by aquahehe_islarpinnnn
